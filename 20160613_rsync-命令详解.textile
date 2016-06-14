@@ -7,6 +7,9 @@ Rsync是linux/Unix文件同步和传送工具。用于替代rcp的一个工具�
 #tar xf rsync-3.0.9.tar.gz
 # cd rsync-3.0.9
 # ./configure && make && make install
+
+rsync -alzI -P ./PoiDataMaker/ /search/PoiDataMaker/
+
  
 参数：
 
